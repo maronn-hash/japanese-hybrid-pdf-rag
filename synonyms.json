@@ -1,0 +1,32 @@
+{
+  "groups": [
+    [
+      "自己回帰言語モデル",
+      "自己回帰モデル",
+      "ARモデル",
+      "Autoregressive Language Model",
+      "Autoregressive Language Models"
+    ],
+    [
+      "大規模言語モデル",
+      "LLM",
+      "Large Language Model",
+      "Large Language Models"
+    ],
+    [
+      "人工知能",
+      "AI",
+      "Artificial Intelligence"
+    ],
+    [
+      "有給休暇",
+      "年次有給休暇",
+      "年休"
+    ],
+    [
+      "公開日",
+      "リリース日"
+    ]
+  ]
+}
+

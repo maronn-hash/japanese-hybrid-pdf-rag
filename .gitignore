@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+*.log
+
+# 公開可能なサンプル以外のPDFを誤って追加しない
+documents/*.pdf
+!documents/portfolio_demo.pdf
+
